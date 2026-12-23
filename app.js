@@ -24,7 +24,7 @@ function searchPokemon() {
             return response.json();
         })
         .then(data => {
-            console.log(data);
+            console.log("Pokemon type:", data.types[0].type.name);
             message.textContent = "";
             displayPokemon(data);
         })
@@ -34,16 +34,38 @@ function searchPokemon() {
 }
 
 function displayPokemon(pokemon) {
+    const type = pokemon.types[0].type.name;
+    const typeClasses = {
+        bug: "card--bug",
+        dark: "card--dark",
+        dragon: "card--dragon",
+        electric: "card--electric",
+        fairy: "card--fairy",
+        fighting: "card--fighting",
+        fire: "card--fire",
+        flying: "card--flying",
+        ghost: "card--ghost",
+        grass: "card--grass",
+        ground: "card--ground",
+        ice: "card--ice",
+        normal: "card--normal",
+        poison: "card--poison",
+        psychic: "card--psychic",
+        rock: "card--rock",
+        steel: "card--steel",
+        water: "card--water"
+    };
+    const typeClass = typeClasses[type] || "";
 
     pokemonList.innerHTML = `
-        <div class="card">
+        <div class="card ${typeClass}">
             <h2>${pokemon.name}</h2>
             <img src="${pokemon.sprites.front_default}"
                  alt="${pokemon.name}">
             <p>ID: ${pokemon.id}</p>
             <p>Height: ${pokemon.height / 10} m</p>
             <p>Weight: ${pokemon.weight / 10} kg</p>
-            <p>Type: ${pokemon.types[0].type.name}</p>
+            <p>Type: ${type}</p>
         </div>
     `;
 }

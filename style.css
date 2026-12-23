@@ -38,3 +38,81 @@ button:hover {
 .card h2 {
     text-transform: capitalize;
 }
+
+.card--bug {
+    background-color: #a8b820;
+}
+
+.card--dark {
+    background-color: #705848;
+    color: white;
+}
+
+.card--dragon {
+    background-color: #7038f8;
+    color: white;
+}
+
+.card--electric {
+    background-color: #f8d030;
+}
+
+.card--fairy {
+    background-color: #ee99ac;
+}
+
+.card--fighting {
+    background-color: #c03028;
+    color: white;
+}
+
+.card--fire {
+    background-color: #f44336;
+    color: white;
+}
+
+.card--flying {
+    background-color: #a890f0;
+}
+
+.card--ghost {
+    background-color: #705898;
+    color: white;
+}
+
+.card--grass {
+    background-color: #78c850;
+}
+
+.card--ground {
+    background-color: #e0c068;
+}
+
+.card--ice {
+    background-color: #98d8d8;
+}
+
+.card--normal {
+    background-color: #a8a878;
+}
+
+.card--poison {
+    background-color: #a040a0;
+    color: white;
+}
+
+.card--psychic {
+    background-color: #f85888;
+}
+
+.card--rock {
+    background-color: #b8a038;
+}
+
+.card--steel {
+    background-color: #b8b8d0;
+}
+
+.card--water {
+    background-color: #6890f0;
+}
