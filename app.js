@@ -4,6 +4,11 @@ const message = document.getElementById("message");
 const pokemonList = document.getElementById("pokemonList");
 
 searchBtn.addEventListener("click", searchPokemon);
+searchInput.addEventListener("keydown", event => {
+    if (event.key === "Enter") {
+        searchPokemon();
+    }
+});
 
 function searchPokemon() {
 
